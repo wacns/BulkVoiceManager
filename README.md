@@ -1,5 +1,10 @@
 # BulkVoiceManager
 
+> [!IMPORTANT]
+> **BulkVoiceManager has moved to [wacns/BetterDiscord-Plugins](https://github.com/wacns/BetterDiscord-Plugins/tree/main/Plugins/BulkVoiceManager).**
+> New versions (1.3.0 and later) are released only there. This repository is archived and stays at 1.2.0.
+> Download the latest version from the new repository: it now needs the small WacnsLib library plugin, linked there.
+
 A [BetterDiscord](https://betterdiscord.app) plugin for moderators: select several people in voice and **move, mute, deafen or disconnect them all at once**.
 
 No library or other plugin required.
